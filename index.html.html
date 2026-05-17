@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Currículo y Pedagogía en la Era Digital — UNESCO 2025</title>
+<meta name="description" content="Infografía interactiva basada en el Capítulo 3 de la UNESCO 2025: Currículo y pedagogía digital, desafíos, equidad e identidades de aprendizaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --blue-dark: #0d2c6e;
+    --blue-mid: #1565c0;
+    --blue-light: #e3f0fc;
+    --green-dark: #1b5e20;
+    --green-mid: #2e7d32;
+    --green-light: #e8f5e9;
+    --purple-dark: #4a148c;
+    --purple-mid: #7b1fa2;
+    --purple-light: #f3e5f5;
+    --orange-dark: #bf360c;
+    --orange-mid: #e65100;
+    --orange-light: #fff3e0;
+    --teal-dark: #004d40;
+    --teal-mid: #00695c;
+    --teal-light: #e0f2f1;
+    --amber-dark: #f57f17;
+    --amber-mid: #f9a825;
+    --amber-light: #fffde7;
+    --red-dark: #b71c1c;
+    --red-mid: #c62828;
+    --red-light: #ffebee;
+    --text-primary: #1a1a2e;
+    --text-secondary: #4a5568;
+    --text-muted: #718096;
+    --surface: #fff;
+    --surface-alt: #f8f9ff;
+    --border: rgba(0,0,0,0.08);
+    --shadow-sm: 0 2px 8px rgba(0,0,0,0.07);
+    --shadow-md: 0 8px 24px rgba(0,0,0,0.12);
+    --shadow-hover: 0 16px 40px rgba(0,0,0,0.16);
+    --radius: 14px;
+    --radius-sm: 8px;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Nunito', sans-serif;
+    background: #f0f4ff;
+    color: var(--text-primary);
+    min-height: 100vh;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(135deg, #0d1b6b 0%, #1565c0 45%, #0288d1 100%);
+    padding: 3.5rem 1.5rem 3rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before, .hero::after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+  }
+  .hero::before { width: 400px; height: 400px; top: -150px; right: -100px; }
+  .hero::after  { width: 250px; height: 250px; bottom: -80px; left: -60px; }
+
+  .hero-badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: #ffd54f;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 5px 16px;
+    border-radius: 20px;
+    margin-bottom: 1.25rem;
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: 900;
+    color: #fff;
+    line-height: 1.15;
+    margin-bottom: 0.4rem;
+  }
+
+  .hero h1 em {
+    color: #ffd54f;
+    font-style: normal;
+  }
+
+  .hero-sub {
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+    color: rgba(255,255,255,0.8);
+    margin-bottom: 1.5rem;
+    font-weight: 400;
+  }
+
+  .hero-source {
+    display: inline-block;
+    background: rgba(255,255,255,0.12);
+    color: rgba(255,255,255,0.9);
+    font-size: 12px;
+    padding: 6px 18px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.2);
+  }
+
+  /* ── LAYOUT ── */
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem;
+  }
+
+  .section-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 1.25rem;
+  }
+
+  .section-num {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px; font-weight: 900;
+    flex-shrink: 0;
+  }
+
+  .section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.1rem, 2.5vw, 1.45rem);
+    font-weight: 700;
+    line-height: 1.25;
+  }
+
+  .section-title p {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 3px;
+  }
+
+  /* ── SECTION BLOCK ── */
+  .section-block {
+    background: var(--surface);
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 2.5rem;
+    overflow: hidden;
+  }
+
+  .section-header {
+    padding: 1.5rem 1.75rem 1.25rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  /* ── CARDS GRID ── */
+  .cards-grid {
+    display: grid;
+    gap: 0;
+  }
+
+  .cards-grid-2 { grid-template-columns: repeat(2, 1fr); }
+  .cards-grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .cards-grid-4 { grid-template-columns: repeat(4, 1fr); }
+  .cards-grid-5 { grid-template-columns: repeat(5, 1fr); }
+  .cards-grid-6 { grid-template-columns: repeat(6, 1fr); }
+
+  @media (max-width: 900px) {
+    .cards-grid-4, .cards-grid-5, .cards-grid-6 { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (max-width: 640px) {
+    .cards-grid-2, .cards-grid-3, .cards-grid-4,
+    .cards-grid-5, .cards-grid-6 { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 400px) {
+    .cards-grid-2, .cards-grid-3, .cards-grid-4,
+    .cards-grid-5, .cards-grid-6 { grid-template-columns: 1fr; }
+  }
+
+  .item-card {
+    padding: 1.25rem 1.1rem;
+    border-right: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    text-decoration: none;
+    display: block;
+    transition: background 0.2s, transform 0.18s;
+    position: relative;
+    cursor: pointer;
+  }
+
+  .item-card:hover {
+    background: #f5f8ff;
+    transform: scale(1.01);
+    z-index: 2;
+  }
+
+  .item-card .item-icon {
+    font-size: 26px;
+    margin-bottom: 9px;
+    display: block;
+    filter: drop-shadow(0 1px 2px rgba(0,0,0,0.1));
+  }
+
+  .item-card h3 {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 5px;
+    line-height: 1.3;
+  }
+
+  .item-card p {
+    font-size: 12px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+
+  .item-link-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: opacity 0.15s;
+  }
+
+  .item-link-tag:hover { opacity: 0.8; }
+  .item-link-tag svg { width: 11px; height: 11px; }
+
+  .tag-blue   { background: var(--blue-light);   color: var(--blue-dark); }
+  .tag-green  { background: var(--green-light);  color: var(--green-dark); }
+  .tag-purple { background: var(--purple-light); color: var(--purple-dark); }
+  .tag-orange { background: var(--orange-light); color: var(--orange-dark); }
+  .tag-teal   { background: var(--teal-light);   color: var(--teal-dark); }
+  .tag-red    { background: var(--red-light);     color: var(--red-dark); }
+  .tag-amber  { background: var(--amber-light);  color: var(--amber-dark); }
+
+  /* ── TOP ACCENT BAR ── */
+  .accent-bar {
+    height: 4px;
+    width: 100%;
+  }
+  .bar-blue   { background: linear-gradient(90deg, #1565c0, #42a5f5); }
+  .bar-green  { background: linear-gradient(90deg, #2e7d32, #66bb6a); }
+  .bar-purple { background: linear-gradient(90deg, #7b1fa2, #ba68c8); }
+  .bar-orange { background: linear-gradient(90deg, #e65100, #ff8f00); }
+  .bar-teal   { background: linear-gradient(90deg, #00695c, #26a69a); }
+
+  /* ── INTRO GRID (¿Qué es?) ── */
+  .intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    padding: 1.75rem;
+  }
+  @media (max-width: 600px) { .intro-grid { grid-template-columns: 1fr; } }
+
+  .intro-card {
+    border-radius: var(--radius-sm);
+    padding: 1.25rem;
+    text-decoration: none;
+    display: block;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: 1px solid transparent;
+  }
+  .intro-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+
+  .intro-card.blue   { background: var(--blue-light);   border-color: #bbdefb; }
+  .intro-card.green  { background: var(--green-light);  border-color: #c8e6c9; }
+
+  .intro-card .intro-icon { font-size: 36px; margin-bottom: 10px; }
+  .intro-card h3 { font-size: 1.1rem; font-weight: 900; margin-bottom: 6px; }
+  .intro-card p { font-size: 13px; line-height: 1.55; }
+
+  .intro-card.blue h3   { color: var(--blue-dark); }
+  .intro-card.green h3  { color: var(--green-dark); }
+  .intro-card.blue p    { color: #1e3a6e; }
+  .intro-card.green p   { color: #1b4020; }
+
+  .intro-note {
+    margin: 0 1.75rem 1.75rem;
+    padding: 1rem 1.25rem;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    line-height: 1.6;
+    border-left: 4px solid;
+  }
+  .intro-note.amber { background: var(--amber-light); border-color: var(--amber-mid); color: #7c4400; }
+  .intro-note.teal  { background: var(--teal-light);  border-color: var(--teal-mid);  color: var(--teal-dark); font-weight: 600; }
+
+  /* ── INSIGHT BOX ── */
+  .insight {
+    margin: 0;
+    padding: 1rem 1.5rem;
+    font-size: 13px;
+    line-height: 1.6;
+    border-top: 1px solid var(--border);
+  }
+  .insight strong { font-weight: 700; }
+  .insight.blue   { background: var(--blue-light);   color: var(--blue-dark); }
+  .insight.green  { background: var(--green-light);  color: var(--green-dark); }
+  .insight.purple { background: var(--purple-light); color: var(--purple-dark); }
+  .insight.orange { background: var(--orange-light); color: var(--orange-dark); }
+  .insight.teal   { background: var(--teal-light);   color: var(--teal-dark); }
+
+  /* ── TRANSFORMATION TABLE ── */
+  .transform-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+  }
+  @media (max-width: 640px) { .transform-grid { grid-template-columns: 1fr; } }
+
+  .transform-col {
+    padding: 1.5rem;
+    border-right: 1px solid var(--border);
+  }
+  .transform-col:last-child { border-right: none; }
+  .transform-col h4 {
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 1rem;
+    padding-bottom: 8px;
+    border-bottom: 2px solid;
+  }
+  .transform-col.trends h4 { color: var(--green-mid); border-color: var(--green-mid); }
+  .transform-col.changes h4 { color: var(--purple-mid); border-color: var(--purple-mid); }
+
+  .transform-item {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+    text-decoration: none;
+    padding: 8px;
+    border-radius: var(--radius-sm);
+    transition: background 0.15s;
+  }
+  .transform-item:hover { background: #f5f8ff; }
+  .transform-item .ti { font-size: 22px; flex-shrink: 0; margin-top: 1px; }
+  .transform-item div h5 { font-size: 13px; font-weight: 700; color: var(--text-primary); margin-bottom: 2px; }
+  .transform-item div p  { font-size: 11.5px; color: var(--text-secondary); line-height: 1.4; }
+
+  /* ── CONCLUSION ── */
+  .conclusion {
+    background: linear-gradient(135deg, #0d1b6b, #1565c0);
+    border-radius: var(--radius);
+    padding: 2.5rem 2rem;
+    margin-bottom: 2.5rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .conclusion::before {
+    content: '';
+    position: absolute;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+    top: -100px; right: -80px;
+  }
+  .conclusion h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    color: #ffd54f;
+    margin-bottom: 0.75rem;
+  }
+  .conclusion p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.85);
+    line-height: 1.7;
+    max-width: 700px;
+    margin-bottom: 1.25rem;
+  }
+  .conclusion-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .c-link {
+    background: rgba(255,255,255,0.12);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 30px;
+    text-decoration: none;
+    border: 1px solid rgba(255,255,255,0.25);
+    transition: background 0.15s;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .c-link:hover { background: rgba(255,255,255,0.22); }
+
+  /* ── FOOTER ── */
+  footer {
+    text-align: center;
+    padding: 2rem 1.5rem;
+    font-size: 12px;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+  }
+  footer a { color: var(--blue-mid); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+
+  /* ── TOOLTIP ── */
+  .tooltip-wrap { position: relative; display: inline-block; }
+  .tooltip-wrap::after {
+    content: attr(data-tip);
+    position: absolute;
+    bottom: calc(100% + 8px);
+    left: 50%; transform: translateX(-50%);
+    background: #1a1a2e;
+    color: #fff;
+    font-size: 11px;
+    padding: 5px 10px;
+    border-radius: 6px;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s;
+    z-index: 10;
+  }
+  .tooltip-wrap:hover::after { opacity: 1; }
+
+  /* ── STICKY NAV ── */
+  .sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    padding: 0.6rem 1.25rem;
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .nav-pill {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 13px;
+    border-radius: 20px;
+    text-decoration: none;
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    transition: all 0.15s;
+  }
+  .nav-pill:hover { background: var(--blue-light); color: var(--blue-dark); border-color: #bbdefb; }
+  .nav-pill.active { background: var(--blue-mid); color: #fff; border-color: var(--blue-mid); }
+
+  /* ── PULSE BADGE ── */
+  .pulse-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: var(--red-light);
+    color: var(--red-dark);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-left: 8px;
+  }
+  .pulse-dot {
+    width: 6px; height: 6px;
+    background: var(--red-mid);
+    border-radius: 50%;
+    animation: pulse 1.5s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.7); }
+  }
+
+  /* ── ARROW ICON ── */
+  .arrow-icon {
+    display: inline-block;
+    width: 13px; height: 13px;
+    vertical-align: middle;
+    opacity: 0.6;
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-badge">UNESCO · 2025 · Capítulo 3</div>
+  <h1>Currículo y Pedagogía<br><em>en la Era Digital</em></h1>
+  <p class="hero-sub">Desafíos, equidad e identidades de aprendizaje</p>
+  <span class="hero-source">Basado en: Currículo y pedagogía, pedagogía Digital — UNESCO (2025)</span>
+</div>
+
+<nav class="sticky-nav" aria-label="Navegación por secciones">
+  <a class="nav-pill active" href="#que-es">¿Qué es?</a>
+  <a class="nav-pill" href="#equidad">1 · Equidad</a>
+  <a class="nav-pill" href="#desafios">2 · Desafíos</a>
+  <a class="nav-pill" href="#tendencias">3 · Tendencias</a>
+  <a class="nav-pill" href="#identidades">4 · Identidades</a>
+  <a class="nav-pill" href="#conclusion">Conclusión</a>
+</nav>
+
+<div class="container">
+
+  <!-- ── SECCIÓN 0: QUÉ ES ── -->
+  <section id="que-es" class="section-block">
+    <div class="accent-bar bar-blue"></div>
+    <div class="section-header">
+      <div class="section-title">
+        <div>
+          <h2>¿Qué es el currículo y la pedagogía?</h2>
+          <p>Conceptos base según la UNESCO 2025</p>
+        </div>
+      </div>
+    </div>
+    <div class="intro-grid">
+      <a class="intro-card blue" href="https://www.ibe.unesco.org/es/curriculum" target="_blank" rel="noopener" aria-label="Explorar currículo en IBE-UNESCO">
+        <div class="intro-icon">📚</div>
+        <h3>Currículo</h3>
+        <p>Conjunto de propósitos, contenidos, experiencias y estrategias que orientan el aprendizaje de los estudiantes en todos los niveles educativos.</p>
+        <span class="item-link-tag tag-blue" style="margin-top:10px; display:inline-flex;">IBE-UNESCO · Currículo global ↗</span>
+      </a>
+      <a class="intro-card green" href="https://www.unesco.org/es/education/digital-education/digital-pedagogy" target="_blank" rel="noopener" aria-label="Explorar pedagogía digital en UNESCO">
+        <div class="intro-icon">🏫</div>
+        <h3>Pedagogía</h3>
+        <p>La manera en que se enseña, se acompaña y se construye el conocimiento dentro de los contextos educativos formales e informales.</p>
+        <span class="item-link-tag tag-green" style="margin-top:10px; display:inline-flex;">UNESCO · Pedagogía digital ↗</span>
+      </a>
+    </div>
+    <div class="intro-note amber">
+      <strong>🌟 Planteamiento UNESCO (2025):</strong> el currículo y la pedagogía deben responder a los cambios sociales, culturales y tecnológicos, promoviendo una educación inclusiva, crítica y centrada en el ser humano.
+      <br><br>
+      <a href="https://unesdoc.unesco.org/ark:/48223/pf0000389836_spa" target="_blank" rel="noopener" style="color: inherit; font-weight:700;">→ Acceder al informe completo UNESCO 2025</a>
+    </div>
+    <div class="intro-note teal">
+      💡 La educación actual debe formar personas capaces de convivir, pensar críticamente y participar activamente en una sociedad digital.
+      <br>
+      <a href="https://www.oecd.org/education/future-of-education-and-skills-2030/curriculum-redesign/" target="_blank" rel="noopener" style="color: inherit; font-weight:700;">→ OCDE: Rediseño curricular 2030 ↗</a>
+    </div>
+  </section>
+
+  <!-- ── SECCIÓN 1: EQUIDAD ── -->
+  <section id="equidad" class="section-block">
+    <div class="accent-bar bar-green"></div>
+    <div class="section-header">
+      <div class="section-title">
+        <div class="section-num" style="background:#e8f5e9; color:#1b5e20;">1</div>
+        <div>
+          <h2>¿Cómo una propuesta curricular contribuye a la equidad social y el bien común?</h2>
+          <p>Cinco dimensiones clave para currículos inclusivos</p>
+        </div>
+      </div>
+    </div>
+    <div class="cards-grid cards-grid-5">
+      <a class="item-card" href="https://www.unicef.org/es/educacion/equidad-educativa" target="_blank" rel="noopener">
+        <span class="item-icon">🌍</span>
+        <h3>Respeto por la diversidad</h3>
+        <p>Promover el reconocimiento y valoración de todas las identidades culturales, lingüísticas y sociales.</p>
+        <span class="item-link-tag tag-green">UNICEF · Equidad ↗</span>
+      </a>
+      <a class="item-card" href="https://www.cepal.org/es/subtemas/educacion-inclusion-y-cohesion-social" target="_blank" rel="noopener">
+        <span class="item-icon">✅</span>
+        <h3>Participación e inclusión</h3>
+        <p>Garantizar que todos los estudiantes, sin excepción, puedan participar plenamente en los procesos educativos.</p>
+        <span class="item-link-tag tag-green">CEPAL · Inclusión ↗</span>
+      </a>
+      <a class="item-card" href="https://www.casel.org/fundamentals-of-sel/" target="_blank" rel="noopener">
+        <span class="item-icon">🤝</span>
+        <h3>Solidaridad y empatía</h3>
+        <p>Desarrollar valores fundamentales para la convivencia en sociedades diversas y complejas.</p>
+        <span class="item-link-tag tag-teal">CASEL · Aprendizaje SEL ↗</span>
+      </a>
+      <a class="item-card" href="https://www.worldbank.org/es/topic/edutech/brief/bridging-the-digital-divide-in-education" target="_blank" rel="noopener">
+        <span class="item-icon">📶</span>
+        <h3>Reducir brechas educativas</h3>
+        <p>Disminuir las desigualdades digitales y educativas entre regiones, géneros y grupos socioeconómicos.</p>
+        <span class="item-link-tag tag-blue">Banco Mundial · Brecha digital ↗</span>
+      </a>
+      <a class="item-card" href="https://www.siteal.iiep.unesco.org/" target="_blank" rel="noopener">
+        <span class="item-icon">🏘️</span>
+        <h3>Necesidades comunitarias</h3>
+        <p>Integrar las realidades, saberes y necesidades reales de cada comunidad en el diseño curricular.</p>
+        <span class="item-link-tag tag-green">SITEAL · Datos AL ↗</span>
+      </a>
+    </div>
+    <div class="insight blue">
+      <strong>🔎 Análisis crítico UNESCO:</strong> no basta con incorporar tecnología al currículo. Es necesario asegurar que todos tengan acceso real, acompañamiento pedagógico y oportunidades significativas de aprendizaje. La equidad educativa implica enseñar desde las realidades y necesidades de cada contexto.
+      <br><a href="https://unesdoc.unesco.org/ark:/48223/pf0000391115_spa" target="_blank" rel="noopener" style="color: var(--blue-dark); font-weight:700; display:inline-block; margin-top:6px;">→ UNESCO: Educación para todos (EPT) 2030 ↗</a>
+    </div>
+  </section>
+
+  <!-- ── SECCIÓN 2: DESAFÍOS ── -->
+  <section id="desafios" class="section-block">
+    <div class="accent-bar bar-orange"></div>
+    <div class="section-header">
+      <div class="section-title">
+        <div class="section-num" style="background:#fff3e0; color:#bf360c;">2</div>
+        <div>
+          <h2>¿Qué desafíos anticipan en la implementación de currículos integradores de ASE y pedagogías digitales?</h2>
+          <p>Cinco obstáculos críticos identificados por la investigación educativa internacional</p>
+        </div>
+      </div>
+    </div>
+    <div class="cards-grid cards-grid-5">
+      <a class="item-card" href="https://www.itu.int/itu-d/reports/statistics/2023/10/05/ff23-internet-use/" target="_blank" rel="noopener">
+        <span class="item-icon">📡</span>
+        <h3>Brecha digital</h3>
+        <p>Muchos estudiantes aún no cuentan con acceso adecuado a internet o dispositivos tecnológicos básicos.</p>
+        <span class="item-link-tag tag-orange">UIT · Estadísticas TIC 2023 ↗</span>
+      </a>
+      <a class="item-card" href="https://www.oecd.org/education/school/talis.htm" target="_blank" rel="noopener">
+        <span class="item-icon">👩‍🏫</span>
+        <h3>Formación docente</h3>
+        <p>Los maestros requieren capacitación constante para integrar herramientas digitales y estrategias emocionales.</p>
+        <span class="item-link-tag tag-blue">OCDE · TALIS Docentes ↗</span>
+      </a>
+      <a class="item-card" href="https://www.who.int/es/news-room/fact-sheets/detail/mental-health-strengthening-our-response" target="_blank" rel="noopener">
+        <span class="item-icon">🧠</span>
+        <h3>Sobrecarga tecnológica</h3>
+        <p>El uso excesivo de plataformas puede afectar la interacción humana y el desarrollo emocional de los estudiantes.</p>
+        <span class="item-link-tag tag-red">OMS · Salud mental digital ↗</span>
+      </a>
+      <a class="item-card" href="https://www.ibe.unesco.org/en/culturally-responsive-teaching" target="_blank" rel="noopener">
+        <span class="item-icon">🌐</span>
+        <h3>Diversidad cultural</h3>
+        <p>Las propuestas curriculares deben adaptarse a diferentes contextos sociales, rurales, urbanos e interculturales.</p>
+        <span class="item-link-tag tag-green">IBE-UNESCO · Cultura ↗</span>
+      </a>
+      <a class="item-card" href="https://www.oecd.org/education/future-of-education-and-skills-2030/curriculum-redesign/" target="_blank" rel="noopener">
+        <span class="item-icon">📊</span>
+        <h3>Evaluación del aprendizaje</h3>
+        <p>Es complejo evaluar habilidades emocionales, trabajo colaborativo y pensamiento crítico con métodos tradicionales.</p>
+        <span class="item-link-tag tag-blue">OCDE · Evaluación 2030 ↗</span>
+      </a>
+    </div>
+    <div class="insight orange">
+      <strong>⚠️ Reflexión crítica:</strong> la tecnología debe utilizarse como una herramienta pedagógica y no como un reemplazo de la interacción humana y el acompañamiento docente. La integración tecnológica sin formación docente adecuada puede ampliar, en lugar de reducir, las desigualdades educativas.
+      <br><a href="https://unesdoc.unesco.org/ark:/48223/pf0000246723_spa" target="_blank" rel="noopener" style="color: var(--orange-dark); font-weight:700; display:inline-block; margin-top:6px;">→ UNESCO: Guía de TIC en educación ↗</a>
+    </div>
+  </section>
+
+  <!-- ── SECCIÓN 3: TENDENCIAS ── -->
+  <section id="tendencias" class="section-block">
+    <div class="accent-bar bar-teal"></div>
+    <div class="section-header">
+      <div class="section-title">
+        <div class="section-num" style="background:#e0f2f1; color:#004d40;">3</div>
+        <div>
+          <h2>¿Cómo se está repensando la educación con relación a las nuevas tendencias tecnológicas?</h2>
+          <p>Nuevas tendencias y transformaciones importantes del rol educativo</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="transform-grid">
+      <div class="transform-col trends">
+        <h4>🚀 Nuevas tendencias</h4>
+        <a class="transform-item" href="https://www.coursera.org/articles/blended-learning" target="_blank" rel="noopener">
+          <span class="item-icon" style="font-size:20px;">💻</span>
+          <div><h5>Aprendizaje híbrido y virtual</h5><p>Modelos que combinan presencialidad con entornos digitales adaptativos.</p></div>
+        </a>
+        <a class="transform-item" href="https://www.unesco.org/en/digital-education/artificial-intelligence" target="_blank" rel="noopener">
+          <span class="item-icon" style="font-size:20px;">🤖</span>
+          <div><h5>IA en procesos educativos</h5><p>Inteligencia artificial para personalizar trayectorias de aprendizaje.</p></div>
+        </a>
+        <a class="transform-item" href="https://www.edutopia.org/topic/game-based-learning" target="_blank" rel="noopener">
+          <span class="item-icon" style="font-size:20px;">🎮</span>
+          <div><h5>Gamificación e interactividad</h5><p>Mecánicas de juego integradas a contextos de aprendizaje significativo.</p></div>
+        </a>
+        <a class="transform-item" href="https://www.miro.com/es/educacion/" target="_blank" rel="noopener">
+          <span class="item-icon" style="font-size:20px;">🖥️</span>
+          <div><h5>Plataformas digitales colaborativas</h5><p>Herramientas para co-crear conocimiento entre estudiantes y docentes.</p></div>
+        </a>
+        <a class="transform-item" href="https://www.khanacademy.org/" target="_blank" rel="noopener">
+          <span class="item-icon" style="font-size:20px;">🎯</span>
+          <div><h5>Personalización del aprendizaje</h5><p>Rutas de aprendizaje adaptadas al ritmo y contexto de cada estudiante.</p></div>
+        </a>
+        <a class="transform-item" href="https://www.canva.com/es_419/aprende/infografias-educacion/" target="_blank" rel="noopener">
+          <span class="item-icon" style="font-size:20px;">📹</span>
+          <div><h5>Recursos multimedia e infografías</h5><p>Contenidos interactivos que favorecen la comprensión visual y auditiva.</p></div>
+        </a>
+      </div>
+      <div class="transform-col changes">
+        <h4>🔄 Transformaciones importantes</h4>
+        <a class="transform-item" href="https://www.edutopia.org/article/rethinking-role-teacher" target="_blank" rel="noopener">
+          <span class="item-icon" style="font-size:20px;">👨‍🏫</span>
+          <div><h5>Del docente transmisor al mediador</h5><p>El maestro guía, orienta y acompaña el aprendizaje en lugar de transmitir contenidos.</p></div>
+        </a>
+        <a class="transform-item" href="https://www.oecd.org/education/student-agency-for-2030.htm" target="_blank" rel="noopener">
+          <span class="item-icon" style="font-size:20px;">🙋</span>
+          <div><h5>Del estudiante pasivo al protagonista</h5><p>Los estudiantes participan activamente construyendo sus propios conocimientos.</p></div>
+        </a>
+        <a class="transform-item" href="https://criticalthinking.org/resources/educational-research/" target="_blank" rel="noopener">
+          <span class="item-icon" style="font-size:20px;">🔍</span>
+          <div><h5>Del contenido memorístico al pensamiento crítico</h5><p>Se prioriza la resolución de problemas, la creatividad y la reflexión profunda.</p></div>
+        </a>
+        <a class="transform-item" href="https://www.pblworks.org/" target="_blank" rel="noopener">
+          <span class="item-icon" style="font-size:20px;">🛠️</span>
+          <div><h5>Aprendizaje basado en proyectos</h5><p>Metodología que integra saberes disciplinares con problemas del mundo real.</p></div>
+        </a>
+        <a class="transform-item" href="https://www.ibe.unesco.org/en/competencies-based-approach" target="_blank" rel="noopener">
+          <span class="item-icon" style="font-size:20px;">🌿</span>
+          <div><h5>Currículo por competencias</h5><p>Enfoque centrado en habilidades aplicables a la vida real más allá del aula.</p></div>
+        </a>
+        <a class="transform-item" href="https://sdgs.un.org/es/goals/goal4" target="_blank" rel="noopener">
+          <span class="item-icon" style="font-size:20px;">🌱</span>
+          <div><h5>Educación para el desarrollo sostenible</h5><p>Integrar los ODS al diseño curricular como eje transversal global.</p></div>
+        </a>
+      </div>
+    </div>
+    <div class="insight teal">
+      <strong>⭐ Idea central:</strong> la educación digital debe formar ciudadanos críticos, éticos y capaces de convivir en entornos tecnológicos complejos. La clave no es la tecnología en sí, sino el uso pedagógico, reflexivo y humanizante que se haga de ella.
+    </div>
+  </section>
+
+  <!-- ── SECCIÓN 4: IDENTIDADES ── -->
+  <section id="identidades" class="section-block">
+    <div class="accent-bar bar-blue" style="background: linear-gradient(90deg,#6a1b9a,#ba68c8);"></div>
+    <div class="section-header">
+      <div class="section-title">
+        <div class="section-num" style="background:#f3e5f5; color:#4a148c;">4</div>
+        <div>
+          <h2>¿Qué tipo de identidades de aprendizaje se promueven y cómo se organizan en los modelos emergentes?</h2>
+          <p>Cinco perfiles del estudiante del siglo XXI y la organización de los modelos emergentes</p>
+        </div>
+      </div>
+    </div>
+    <div class="cards-grid cards-grid-5">
+      <a class="item-card" href="https://www.edutopia.org/topic/self-directed-learning" target="_blank" rel="noopener">
+        <span class="item-icon">🧩</span>
+        <h3>Aprendiz autónomo</h3>
+        <p>Capaz de investigar, explorar y dirigir su propio proceso de aprendizaje de manera independiente.</p>
+        <span class="item-link-tag tag-purple">Edutopia · Autonomía ↗</span>
+      </a>
+      <a class="item-card" href="https://www.oecd.org/education/collaborative-learning-improving-outcomes.htm" target="_blank" rel="noopener">
+        <span class="item-icon">👥</span>
+        <h3>Aprendiz colaborativo</h3>
+        <p>Trabaja con otros, comparte ideas y participa en comunidades de aprendizaje activas y diversas.</p>
+        <span class="item-link-tag tag-blue">OCDE · Aprendizaje colaborativo ↗</span>
+      </a>
+      <a class="item-card" href="https://criticalthinking.org/resources/educational-research/" target="_blank" rel="noopener">
+        <span class="item-icon">🔬</span>
+        <h3>Aprendiz crítico</h3>
+        <p>Analiza la información y reflexiona sobre los impactos sociales y tecnológicos de lo que aprende.</p>
+        <span class="item-link-tag tag-purple">Foundation for Critical Thinking ↗</span>
+      </a>
+      <a class="item-card" href="https://www.coe.int/en/web/intercultural-dialogue/education" target="_blank" rel="noopener">
+        <span class="item-icon">🌏</span>
+        <h3>Aprendiz intercultural</h3>
+        <p>Reconoce y respeta diferentes culturas, saberes y formas de vida con apertura y curiosidad.</p>
+        <span class="item-link-tag tag-teal">Consejo de Europa · Interculturalidad ↗</span>
+      </a>
+      <a class="item-card" href="https://casel.org/fundamentals-of-sel/" target="_blank" rel="noopener">
+        <span class="item-icon">💚</span>
+        <h3>Aprendiz emocionalmente consciente</h3>
+        <p>Gestiona emociones, fortalece la empatía y construye relaciones saludables con su entorno.</p>
+        <span class="item-link-tag tag-green">CASEL · Aprendizaje socioemocional ↗</span>
+      </a>
+    </div>
+
+    <div style="padding: 1.25rem 1.5rem; border-top: 1px solid var(--border);">
+      <h4 style="font-size:13px; font-weight:800; text-transform:uppercase; letter-spacing:0.08em; color: var(--purple-mid); margin-bottom:1rem;">🗂️ Organización en modelos emergentes</h4>
+      <div class="cards-grid cards-grid-4" style="gap: 12px;">
+        <a class="item-card" href="https://www.pblworks.org/" target="_blank" rel="noopener" style="border:1px solid var(--border); border-radius:10px;">
+          <span class="item-icon">🛠️</span>
+          <h3>Aprendizaje basado en proyectos</h3>
+          <p>Metodología que sitúa al estudiante frente a problemas reales del mundo.</p>
+          <span class="item-link-tag tag-purple">PBLWorks ↗</span>
+        </a>
+        <a class="item-card" href="https://www.microsoft.com/es-es/education/products/teams" target="_blank" rel="noopener" style="border:1px solid var(--border); border-radius:10px;">
+          <span class="item-icon">🤲</span>
+          <h3>Trabajo colaborativo</h3>
+          <p>Entornos y plataformas que favorecen el trabajo conjunto entre estudiantes y docentes.</p>
+          <span class="item-link-tag tag-blue">MS Teams Educación ↗</span>
+        </a>
+        <a class="item-card" href="https://www.ibe.unesco.org/en/interdisciplinary-approach" target="_blank" rel="noopener" style="border:1px solid var(--border); border-radius:10px;">
+          <span class="item-icon">🔗</span>
+          <h3>Experiencias interdisciplinarias</h3>
+          <p>Integración de contenidos de diversas áreas del saber en torno a temas comunes.</p>
+          <span class="item-link-tag tag-teal">IBE-UNESCO ↗</span>
+        </a>
+        <a class="item-card" href="https://www.siteal.iiep.unesco.org/" target="_blank" rel="noopener" style="border:1px solid var(--border); border-radius:10px;">
+          <span class="item-icon">🌱</span>
+          <h3>Participación familiar y comunitaria</h3>
+          <p>Involucramiento activo de las familias y comunidades en los procesos educativos.</p>
+          <span class="item-link-tag tag-green">SITEAL · Contexto social ↗</span>
+        </a>
+      </div>
+    </div>
+    <div class="insight purple">
+      <strong>🧭 Clave de integración:</strong> los modelos emergentes articulan tecnología y contexto social, buscando que cada estudiante se convierta en protagonista activo de su aprendizaje, con conciencia crítica y compromiso ético con su comunidad.
+    </div>
+  </section>
+
+  <!-- ── CONCLUSIÓN ── -->
+  <section id="conclusion" class="conclusion">
+    <h2>Conclusión</h2>
+    <p>La transformación curricular y pedagógica propuesta por la UNESCO busca una educación más humana, inclusiva y adaptada a los desafíos del siglo XXI. El uso de tecnologías digitales debe acompañarse de equidad, pensamiento crítico y desarrollo emocional para garantizar procesos educativos significativos.</p>
+    <div class="conclusion-links">
+      <a class="c-link" href="https://unesdoc.unesco.org/ark:/48223/pf0000389836_spa" target="_blank" rel="noopener">📄 Informe UNESCO 2025</a>
+      <a class="c-link" href="https://www.oecd.org/education/future-of-education-and-skills-2030/" target="_blank" rel="noopener">🌐 OCDE Educación 2030</a>
+      <a class="c-link" href="https://sdgs.un.org/es/goals/goal4" target="_blank" rel="noopener">🎯 ODS 4 · Educación de calidad</a>
+      <a class="c-link" href="https://www.unicef.org/es/educacion" target="_blank" rel="noopener">💙 UNICEF · Educación</a>
+      <a class="c-link" href="https://casel.org" target="_blank" rel="noopener">💚 CASEL · Aprendizaje SEL</a>
+      <a class="c-link" href="https://www.siteal.iiep.unesco.org/" target="_blank" rel="noopener">📊 SITEAL · América Latina</a>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p><strong>Referencia:</strong> UNESCO. (2025). <em>Currículo y pedagogía: pedagogía digital y transformación educativa.</em> UNESCO. &nbsp;·&nbsp;
+  <a href="https://unesdoc.unesco.org/ark:/48223/pf0000389836_spa" target="_blank" rel="noopener">Acceder al documento ↗</a></p>
+  <p style="margin-top:0.5rem; font-size:11px;">Infografía interactiva generada con fines educativos · 2025</p>
+</footer>
+
+<script>
+  const pills = document.querySelectorAll('.nav-pill');
+  const sections = document.querySelectorAll('section[id]');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        pills.forEach(p => p.classList.remove('active'));
+        const active = document.querySelector(`.nav-pill[href="#${e.target.id}"]`);
+        if (active) active.classList.add('active');
+      }
+    });
+  }, { threshold: 0.3 });
+  sections.forEach(s => observer.observe(s));
+</script>
+
+</body>
+</html>
